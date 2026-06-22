@@ -1,0 +1,2 @@
+# dayan
+basics . diagrama
